@@ -1,80 +1,15 @@
 {
-  "nodes": [
-    {
-      "id": "cc1c3a12a171c781",
-      "x": -200,
-      "y": -680,
-      "width": 344,
-      "height": 400,
-      "type": "file",
-      "file": "PortalJump/Paradox/Paradox.png"
-    },
-    {
-      "id": "e2801ccd815614d6",
-      "x": -228,
-      "y": 20,
-      "width": 400,
-      "height": 374,
-      "type": "file",
-      "file": "PortalJump/ConsciousnessScale/ConsciousnessScale.jpg"
-    },
-    {
-      "id": "202237c3dd8e9b90",
-      "x": -150,
-      "y": -187,
-      "width": 250,
-      "height": 60,
-      "type": "text",
-      "text": "Optical Illusions are trippy"
-    },
-    {
-      "id": "411e0dad731934cd",
-      "x": 342,
-      "y": -512,
-      "width": 250,
-      "height": 60,
-      "type": "text",
-      "text": "This is from an Escher painting"
-    },
-    {
-      "id": "516c114c3b6afd11",
-      "x": -152,
-      "y": 485,
-      "width": 250,
-      "height": 60,
-      "type": "text",
-      "text": "consciousness is also somewhat paradoxical"
-    }
-  ],
-  "edges": [
-    {
-      "id": "54368c42f7680c13",
-      "fromNode": "cc1c3a12a171c781",
-      "fromSide": "bottom",
-      "toNode": "202237c3dd8e9b90",
-      "toSide": "top"
-    },
-    {
-      "id": "af92f34a2befe5b0",
-      "fromNode": "202237c3dd8e9b90",
-      "fromSide": "bottom",
-      "toNode": "e2801ccd815614d6",
-      "toSide": "top"
-    },
-    {
-      "id": "27683925f78de122",
-      "fromNode": "cc1c3a12a171c781",
-      "fromSide": "right",
-      "toNode": "411e0dad731934cd",
-      "toSide": "left",
-      "toEnd": "none"
-    },
-    {
-      "id": "42c16c4a447a9ca3",
-      "fromNode": "e2801ccd815614d6",
-      "fromSide": "bottom",
-      "toNode": "516c114c3b6afd11",
-      "toSide": "top"
-    }
-  ]
+	"nodes":[
+		{"id":"cc1c3a12a171c781","type":"file","file":"PortalJump/Paradox/Paradox.png","x":-200,"y":-680,"width":344,"height":400},
+		{"id":"e2801ccd815614d6","type":"file","file":"PortalJump/ConsciousnessScale/ConsciousnessScale.jpg","x":-228,"y":20,"width":400,"height":374},
+		{"id":"202237c3dd8e9b90","type":"text","text":"Optical Illusions are trippy","x":-150,"y":-187,"width":250,"height":60},
+		{"id":"411e0dad731934cd","type":"text","text":"This is from an Escher painting","x":342,"y":-512,"width":250,"height":60},
+		{"id":"516c114c3b6afd11","type":"text","text":"consciousness is also somewhat paradoxical","x":-152,"y":485,"width":250,"height":60}
+	],
+	"edges":[
+		{"id":"54368c42f7680c13","fromNode":"cc1c3a12a171c781","fromSide":"bottom","toNode":"202237c3dd8e9b90","toSide":"top"},
+		{"id":"af92f34a2befe5b0","fromNode":"202237c3dd8e9b90","fromSide":"bottom","toNode":"e2801ccd815614d6","toSide":"top"},
+		{"id":"27683925f78de122","fromNode":"cc1c3a12a171c781","fromSide":"right","toNode":"411e0dad731934cd","toSide":"left","toEnd":"none"},
+		{"id":"42c16c4a447a9ca3","fromNode":"e2801ccd815614d6","fromSide":"bottom","toNode":"516c114c3b6afd11","toSide":"top"}
+	]
 }
