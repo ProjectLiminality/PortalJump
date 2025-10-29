@@ -1,0 +1,6 @@
+[submodule "Paradox"]
+	path = Paradox
+	url = /Users/davidrug/DemoVault/Paradox
+[submodule "ConsciousnessScale"]
+	path = ConsciousnessScale
+	url = /Users/davidrug/DemoVault/ConsciousnessScale

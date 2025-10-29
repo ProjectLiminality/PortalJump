@@ -4,6 +4,10 @@
   "type": "dream",
   "dreamTalk": "PortalJump.png",
   "liminalWebRelationships": [],
-  "submodules": [],
-  "supermodules": []
+  "submodules": [
+    "rad:z3v3LKXMx3sesehXwccd3Yvx4cPqC",
+    "rad:z4K6ws8UKgg1GerbiNVsFEwSisW7"
+  ],
+  "supermodules": [],
+  "radicleId": "rad:z3VNuupN5TC4cWL2SrYVFqeXWk5sZ"
 }
