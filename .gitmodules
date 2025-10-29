@@ -1,6 +1,6 @@
 [submodule "Paradox"]
 	path = Paradox
-	url = /Users/davidrug/DemoVault/Paradox
+	url = https://github.com/ProjectLiminality/Paradox.git
 [submodule "ConsciousnessScale"]
 	path = ConsciousnessScale
-	url = /Users/davidrug/DemoVault/ConsciousnessScale
+	url = https://github.com/ProjectLiminality/ConsciousnessScale.git
